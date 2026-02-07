@@ -1,0 +1,2 @@
+# HighExpensionKyouteiMl_taniguchi
+競艇AI
